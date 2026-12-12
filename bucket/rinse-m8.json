@@ -2,11 +2,11 @@
     "description": "Desktop app for Rinse.fm with advanced features",
     "homepage": "https://github.com/idleberg/rinse-m8",
     "license": "MIT",
-    "version": "0.30.2",
+    "version": "0.31.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/idleberg/rinse-m8/releases/download/v0.30.2/Rinse-M8_0.30.2_x64-setup.exe#/dl.7z",
-            "hash": "sha256:d8224fafd0def13ac8e2d2a66967d94f205ea863f572712f4a334ca70c87ddbf"
+            "url": "https://github.com/idleberg/rinse-m8/releases/download/v0.31.1/Rinse-M8_0.31.1_x64-setup.exe#/dl.7z",
+            "hash": "sha256:695a9ee539ad31f99698fe15d238a113f7a70d0574e0b8cc811d2829649e0e5f"
         }
     },
     "installer": {
